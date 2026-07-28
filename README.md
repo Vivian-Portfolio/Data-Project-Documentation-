@@ -141,7 +141,6 @@ The dataset contains 100 patient records from `Bam in Gilead Hospital`.
 
 > *Row count:* 100 patient records
 > *Key table:* bam_in_gilead_hospital.patient
-> *Date format:* DD/MM/YYYY (stored as text — converted using STR_TO_DATE in queries)
 ---
 
 ## 7. SQL Analysis & Queries
